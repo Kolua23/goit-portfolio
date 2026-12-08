@@ -1,0 +1,46 @@
+*{
+    font-family: 'Times New Roman', Times, serif;
+  
+    padding: 0;
+    margin: 0;
+}
+.box-flex{
+ width: 1440px;
+}
+.d-flex{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+header{
+    background-color: aqua;
+    height: 50px;
+}
+menu .container{
+flex-wrap: wrap;
+}
+figure img{
+    border-radius: 200px;
+
+}
+ul a{
+    display: flex;
+    justify-content: center;
+}
+figure img:hover,
+figure img:active{
+    transform: scale(1.1);
+    transition: all 0,5s ease-in-out;
+}
+figure h2{
+    color: blue;
+    border: 3px solid rgb(36, 214, 187);
+    border-radius: 150px;
+    text-align: center;
+
+}
+figure h2:hover,
+figure h2:active{
+    color: aqua;
+
+}
