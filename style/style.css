@@ -4,34 +4,47 @@
     padding: 0;
     margin: 0;
 }
+
 .box-flex{
- width: 1440px;
+ min-width: 1440px;
+ width: 100%;
+ 
 }
+
 .d-flex{
     display: flex;
     justify-content: space-around;
     align-items: center;
 }
 header{
-    background-color: aqua;
+    background-color: rgba(19, 14, 24, 0.301);
     height: 50px;
 }
 menu .container{
 flex-wrap: wrap;
 }
-figure img{
+.menu{
+    border: 3px solid rgb(119, 124, 168);
+    background-color: rgb(38, 46, 43,0.5);
+    border-radius: 200px;
+}
+ img{
     border-radius: 200px;
 
 }
-ul a{
-    display: flex;
+ a{
+    display: contents;
     justify-content: center;
+}
+ul li{
+    text-decoration: none;
 }
 figure img:hover,
 figure img:active{
     transform: scale(1.1);
     transition: all 0,5s ease-in-out;
 }
+
 figure h2{
     color: blue;
     border: 3px solid rgb(36, 214, 187);
